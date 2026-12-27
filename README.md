@@ -1,6 +1,6 @@
 # Bonjour, je suis Aboubakar 👋
 
-Licencié en **Génie logiciel** (Université Dakar Bourguiba, 2022–2025), je conçois des **plateformes web de gestion** pour la santé, l'éducation et l'administration. Je prépare le Master Génie logiciel & Systèmes d'information à l'ESP de Dakar.
+Licencié en Génie logiciel (Université Dakar Bourguiba, 2022–2025), je conçois des plateformes web de gestion pour la santé, l'éducation et l'administration. Je prépare actuellement un Master en Intelligence Artificielle et Big Data au Dakar Institute of Technology (DIT).
 
 🌐 **Portfolio :** [ben-adjid.github.io/portfolio](https://ben-adjid.github.io/portfolio/)
 
